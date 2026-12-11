@@ -1,0 +1,43 @@
+name: Feature Request
+description: Suggest an idea or improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+
+body:
+  - type: input
+    id: contact
+    attributes:
+      label: Contact Details
+      description: How can we contact you?
+      placeholder: email@example.com
+    validations:
+      required: false
+
+  - type: dropdown
+    id: request-type
+    attributes:
+      label: Type of Request
+      options:
+        - New Feature
+        - Improvement
+        - Enhancement
+    validations:
+      required: true
+
+  - type: textarea
+    id: goal
+    attributes:
+      label: What is the goal?
+      description: What are you trying to achieve?
+      placeholder: Describe the goal
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Details of your suggestion
+      description: Explain your idea in detail
+      placeholder: Describe your suggestion
+    validations:
+      required: true
